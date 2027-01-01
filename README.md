@@ -33,8 +33,9 @@ No other APIs, analytics, telemetry, or third-party services are involved.
   or ends while VS Code is running
 - **Pricing row in the balance menu** — the next surge transition shown in
   UTC (English) or Shanghai time (中文)
-- All computed locally from the published surge windows (09:00–12:00 and
-  14:00–18:00 Asia/Shanghai) — no extra API calls
+- All computed locally from the published peak windows (09:00–12:00 and
+  14:00–18:00 Asia/Shanghai, Monday–Friday, excluding Chinese public holidays)
+  — no extra API calls
 
 ## Features
 
@@ -46,9 +47,12 @@ No other APIs, analytics, telemetry, or third-party services are involved.
   pricing state (normal or surge) with a live countdown to the next
   transition, turns amber while surge pricing is active, and pops up a
   notification when surge starts or ends. Transition times are shown in UTC
-  for English and Shanghai time for Chinese. Computed locally from the
-  official surge windows (09:00–12:00 and 14:00–18:00 Asia/Shanghai) — no
-  extra API calls
+  for English and Shanghai time for Chinese. Peak pricing applies only
+  09:00–12:00 and 14:00–18:00 Asia/Shanghai, Monday–Friday, excluding Chinese
+  public holidays; weekends (including make-up working weekends) and official
+  holiday periods are off-peak all day. The built-in holiday schedule covers
+  2026–2027 and should be updated when the next State Council schedule is
+  published. Computed locally — no extra API calls
 - **Mandatory low-credit alert** — a modal warning always fires below $1 / ¥7
   and when credits run out, so you can never silently hit an empty balance.
   Every alert includes a one-click "Top Up" button

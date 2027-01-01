@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Surge-pricing state and countdowns now follow DeepSeek's published weekday
+  rule: peak pricing applies only Monday–Friday, and weekends (including
+  make-up working weekends) and Chinese public holidays are off-peak all day.
+  The countdown and transition notifications skip non-peak days using the
+  official State Council holiday periods for 2026–2027.
+
 ## [1.2.2] - 2026-07-18
 
 ### Added
